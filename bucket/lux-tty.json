@@ -1,12 +1,12 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Terminals, files and remote desktops in one window",
     "homepage": "https://github.com/Vib0/lux-tty",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vib0/lux-tty/releases/download/v0.1.1/Lux.exe",
-            "hash": "a9f9a3c0121cd5e08101aee0e9f3cef5ac1722af8362f5e924a7b634575e86a6"
+            "url": "https://github.com/Vib0/lux-tty/releases/download/v0.1.2/Lux.exe",
+            "hash": "29bad3c82601277b189476943b710ab0d35fd16a811959cb638066cfd3bbdeee"
         }
     },
     "bin": [["Lux.exe", "lux-tty"]],

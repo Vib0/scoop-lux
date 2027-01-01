@@ -1,12 +1,12 @@
 {
-    "version": "0.1.4",
-    "description": "Terminals, files and remote desktops in one window",
+    "version": "0.1.6",
+    "description": "Modern SSH terminal with SFTP, RDP, VNC and X11 built in",
     "homepage": "https://github.com/Vib0/lux-tty",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vib0/lux-tty/releases/download/v0.1.4/Lux.exe",
-            "hash": "7ddf989136d73cf2acbbaec6c92df388f261a84de748e7cd6385695b30a8c095"
+            "url": "https://github.com/Vib0/lux-tty/releases/download/v0.1.6/Lux.exe",
+            "hash": "8b4fbda90ab841fddf31f68e7956bac3358f847569e5c312874c645d374f7db7"
         }
     },
     "bin": [["Lux.exe", "lux-tty"]],
